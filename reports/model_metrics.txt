@@ -1,0 +1,21 @@
+Customer Purchase Intention Prediction
+=============================================
+
+accuracy: 0.8742903487429035
+precision: 0.5708661417322834
+recall: 0.7591623036649214
+f1_score: 0.651685393258427
+roc_auc: 0.9229230939293144
+average_precision: 0.7125434344505234
+best_cv_average_precision: 0.7355761661183274
+best_params: {'classifier__max_depth': None, 'classifier__min_samples_leaf': 2, 'classifier__min_samples_split': 5, 'classifier__n_estimators': 200}
+
+Classification Report:
+              precision    recall  f1-score   support
+
+ No Purchase       0.95      0.90      0.92      2084
+    Purchase       0.57      0.76      0.65       382
+
+    accuracy                           0.87      2466
+   macro avg       0.76      0.83      0.79      2466
+weighted avg       0.89      0.87      0.88      2466

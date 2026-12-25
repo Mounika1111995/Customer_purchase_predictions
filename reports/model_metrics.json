@@ -1,0 +1,15 @@
+{
+  "accuracy": 0.8742903487429035,
+  "precision": 0.5708661417322834,
+  "recall": 0.7591623036649214,
+  "f1_score": 0.651685393258427,
+  "roc_auc": 0.9229230939293144,
+  "average_precision": 0.7125434344505234,
+  "best_cv_average_precision": 0.7355761661183274,
+  "best_params": {
+    "classifier__max_depth": null,
+    "classifier__min_samples_leaf": 2,
+    "classifier__min_samples_split": 5,
+    "classifier__n_estimators": 200
+  }
+}
